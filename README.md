@@ -98,6 +98,7 @@ This repository automatically tracks and logs my problem-solving journey on Leet
 | [0026-remove-duplicates-from-sorted-array](https://github.com/nasim-ahmmed19/LeetCode-DSA-Python-problem/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0189-rotate-array](https://github.com/nasim-ahmmed19/LeetCode-DSA-Python-problem/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/nasim-ahmmed19/LeetCode-DSA-Python-problem/tree/master/0283-move-zeroes) |
+| [0876-middle-of-the-linked-list](https://github.com/nasim-ahmmed19/LeetCode-DSA-Python-problem/tree/master/0876-middle-of-the-linked-list) |
 | [2271-rearrange-array-elements-by-sign](https://github.com/nasim-ahmmed19/LeetCode-DSA-Python-problem/tree/master/2271-rearrange-array-elements-by-sign) |
 ## Hash Table
 |  |
@@ -157,4 +158,8 @@ This repository automatically tracks and logs my problem-solving journey on Leet
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/nasim-ahmmed19/LeetCode-DSA-Python-problem/tree/master/0069-sqrtx) |
+## Linked List
+|  |
+| ------- |
+| [0876-middle-of-the-linked-list](https://github.com/nasim-ahmmed19/LeetCode-DSA-Python-problem/tree/master/0876-middle-of-the-linked-list) |
 <!---LeetCode Topics End-->
